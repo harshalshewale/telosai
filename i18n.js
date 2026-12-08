@@ -15,10 +15,10 @@
     'hero.eyebrow': 'Sản phẩm &amp; tư vấn AI · Việt Nam',
     'hero.l1': 'Trí tuệ',
     'hero.l2': 'có <em>mục đích.</em>',
-    'hero.lead': 'Sản phẩm và dịch vụ tư vấn AI giúp con người làm được nhiều hơn và tổ chức vận hành tốt hơn — xây dựng tại Việt Nam, cho khu vực và thế giới.',
+    'hero.lead': 'Sản phẩm và tư vấn AI, xây dựng tại Việt Nam cho khu vực và thế giới.',
     'hero.btn2': 'Xem cách chúng tôi làm việc',
     'hero.new': 'Mới',
-    'hero.badge': 'GrowIQ, nền tảng trí tuệ marketing bằng AI của chúng tôi, đã ra mắt',
+    'hero.badge': 'GrowIQ đã ra mắt',
 
     'gq.live': 'Sản phẩm đầu tiên · Đã ra mắt',
     'gq.h2': 'Biết tiền marketing của bạn <em>biến thành khách hàng ở đâu.</em>',

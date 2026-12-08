@@ -206,9 +206,9 @@
       W = canvas.clientWidth; H = canvas.clientHeight;
       canvas.width = W * dpr; canvas.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       const mobile = W < 860;
-      const size = mobile ? Math.min(H * .19, W * .45) : Math.min(H * .66, W * .38);
+      const size = mobile ? Math.min(H * .19, W * .45) : Math.min(H * .6, W * .32);
       const s = size / 120;
-      const ox = mobile ? W / 2 - 50 * s : W * .72 - 50 * s;
+      const ox = mobile ? W / 2 - 50 * s : W * .76 - 50 * s;
       const oy = mobile ? 84 : (H - size) / 2;
       const N = mobile ? 900 : 1900;
       pts = [];
