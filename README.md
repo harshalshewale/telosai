@@ -1,6 +1,6 @@
 # telosai
 
-Website for **TELOS AI** — *Intelligence with purpose.* AI products and consulting from Vietnam.
+Website for **TELOS AI** — *Intelligence with purpose.* AI products and consulting from Vietnam
 
 A static, dependency-free site: plain HTML, CSS and JavaScript. No build step.
 
